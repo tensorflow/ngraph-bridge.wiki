@@ -9,3 +9,6 @@
 6. PR new branch to master branch
 7. Once merged to master, merge the master to the release branch (eg, r0.12)
 8. Create a new release
+
+
+If TF version is updating also take care of [these steps](https://github.com/tensorflow/ngraph-bridge/wiki/Update-TF-version-in-ngraph-bridge).
