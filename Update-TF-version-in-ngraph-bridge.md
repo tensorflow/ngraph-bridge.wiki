@@ -3,11 +3,11 @@
 2. Update all the yaml files and run-pipeline.sh file required for ci [buildkite](https://github.com/tensorflow/ngraph-bridge/tree/master/test/ci/buildkite)
 3. Login to each buildkite agent listed below separately and follow these steps to build tensorflow and have a tensorflow wheel file available for ci. 
 
-* _sudo su - buildkite-agent_
-* _git clone https://github.com/tensorflow/ngraph-bridge.git_
-* _./build_tf.py --tf_version <tensorflow version> --output_dir /localdisk/buildkite -agent/prebuilt_tensorflow_version_
+* sudo su - buildkite-agent
+* git clone https://github.com/tensorflow/ngraph-bridge.git
+* ./build_tf.py --tf_version <tensorflow version> --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_version
  
-Ex: _./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_1_14_0_
+Ex: ./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_1_14_0
 
 List of current buildkite agents - https://buildkite.com/organizations/ngraph/agents
 Hostnames for the agents being used right now: 
