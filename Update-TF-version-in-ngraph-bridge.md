@@ -9,10 +9,3 @@
  
 Ex: ./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_1_14_0
 
-List of current buildkite agents - https://buildkite.com/organizations/ngraph/agents
-Hostnames for the agents being used right now: 
-* nervana-skx30.fm.intel.com
-* nervana-skx31.fm.intel.com
-* nervana-skx35.fm.intel.com
-* nervana-skx71.fm.intel.com
-* nervana-titanxp26.fm.intel.com
