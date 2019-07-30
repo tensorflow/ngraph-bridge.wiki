@@ -3,9 +3,9 @@
 * Update build_ngtf.py —> nGraph version number (ngraph_version)
 * Update CMakeLists.txt —> nGraph version number (GIT_TAG)
 * Update bazel/WORKSPACE (sha25, strip_prefix and urls)
-* * Bazel commands: Go to the ngraph-tf directory
-* * * ./configure_bazel.sh
-* * * bazel build libngraph_bridge.so
+* Bazel commands: Go to the ngraph-tf directory
+  ./configure_bazel.sh
+  bazel build libngraph_bridge.so
 3. Update version.cc: NG_TF_MINOR_VERSION, NG_TF_PATCH_VERSION. NG_TF_VERSION_SUFFIX as necessary
 4. Update python/setup.in.py: The line that says 'version'
 5. Update the README.md
