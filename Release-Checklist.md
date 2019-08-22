@@ -3,6 +3,7 @@
 * Update build_ngtf.py —> nGraph version number (ngraph_version)
 * Update CMakeLists.txt —> nGraph version number (GIT_TAG)
 * Update bazel/WORKSPACE (sha25, strip_prefix and urls)
+* Update bazel/NGRAPH.BUILD -> NGRAPH_VERSION 
 * Bazel commands for getting SHA: Go to the ngraph-tf directory
   ./configure_bazel.sh
   bazel build libngraph_bridge.so
