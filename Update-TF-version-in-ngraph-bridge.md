@@ -7,6 +7,8 @@
 * sudo su - buildkite-agent
 * git clone https://github.com/tensorflow/ngraph-bridge.git
 * ./build_tf.py --tf_version <tensorflow version> --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_version
+
+5. Update the bazel version in Dockerfile.clang-8.ubuntu18.04 (bazel/docker/Dockerfile.clang-8.ubuntu18.04)
  
 Ex: ./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_1_14_0
 
