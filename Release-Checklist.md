@@ -16,3 +16,5 @@
 
 
 If TF version is updating also take care of [these steps](https://github.com/tensorflow/ngraph-bridge/wiki/Update-TF-version-in-ngraph-bridge).
+
+If MKLDNN version is being upgraded, make changes in bazel/WORKSPACE and mkl_dnn.BUILD
