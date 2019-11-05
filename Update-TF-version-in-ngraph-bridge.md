@@ -12,3 +12,6 @@
  
 Ex: ./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/prebuilt_tensorflow_1_14_0
 
+
+Remember to change bazel version in buildkite
+
