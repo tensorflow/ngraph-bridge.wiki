@@ -5,7 +5,7 @@
 * Update bazel/WORKSPACE (sha25, strip_prefix and urls)
 * Update bazel/ngraph.BUILD -> NGRAPH_VERSION 
 * Bazel commands for getting SHA: Go to the ngraph-tf directory
-  ./configure_bazel.sh
+  ./configure_bazel.sh;
   bazel build ngraph_bridge_lib
 3. Update version.cc: NG_TF_MINOR_VERSION, NG_TF_PATCH_VERSION. NG_TF_VERSION_SUFFIX as necessary
 4. Update python/setup.in.py: The line that says 'version'
