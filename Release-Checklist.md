@@ -4,7 +4,7 @@
 * Update CMakeLists.txt —> nGraph version number (GIT_TAG)
 * Update bazel/WORKSPACE (sha25, strip_prefix and urls)
 * Update bazel/ngraph.BUILD -> NGRAPH_VERSION 
-* Make sure your virtual env is deactivated.
+* Make sure your virtual env is deactivated, before you proceed to next step.
 * Bazel commands for getting SHA: Go to the ngraph-tf directory
   ./configure_bazel.sh;
   bazel build ngraph_bridge_lib
