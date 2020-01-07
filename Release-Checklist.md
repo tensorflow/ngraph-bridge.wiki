@@ -11,8 +11,7 @@
 * Bazel commands for getting SHA: Go to the ngraph-tf directory
   ./configure_bazel.sh;
   bazel build ngraph_bridge_lib
-  - This errors out but print the SHA256
-  - e.g. LOG
+  - This errors out but print the SHA256, you will see something like below
 INFO: SHA256 (https://mirror.bazel.build/github.com/NervanaSystems/ngraph/archive/ng-version.tar.gz) = 12345
   - Copy the SHA and add it to bazel/WORKSPACE
 sha256="12345"
