@@ -15,3 +15,5 @@ Ex: ./build_tf.py --tf_version v1.14.0 --output_dir /localdisk/buildkite-agent/p
 
 Remember to change bazel version in buildkite
 
+Update https://www.ngraph.ai/ to reflect the changed dependency
+
